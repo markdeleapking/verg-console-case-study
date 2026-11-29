@@ -2,7 +2,7 @@
 
 **One console for a private network, its access rules, its monitoring, its server health, its data lanes, its infrastructure blueprints and its audit evidence.**
 
-[Live site](https://cloudverg.com/products/console/) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
+[Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 
 ![Cloudverg Console product page](screenshots/desktop.png)
 
@@ -23,6 +23,12 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
+
+## Watch it
+
+A ten minute walk through all seven products on a real multi-region network, with chapters for each one.
+
+<a href="https://youtu.be/O629VyUkZgk"><img src="screenshots/demo-film.jpg" alt="Cloudverg Console demo film on YouTube" width="640"></a>
 
 ## Architecture
 

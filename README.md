@@ -1,0 +1,70 @@
+# Cloudverg Console
+
+**One console for a private network, its access rules, its monitoring, its server health, its data lanes, its infrastructure blueprints and its audit evidence.**
+
+[Live site](https://cloudverg.com/products/console/) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
+
+![Cloudverg Console product page](screenshots/desktop.png)
+
+## The problem
+
+Teams with servers in several clouds, an office and a few laptops end up with a different tool for every job: a VPN here, firewall rules edited server by server there, a monitoring service that cannot see private machines, and screenshots collected by hand when an auditor asks. The pieces never agree with each other, so nobody can say what changed just before something broke or what is really enforced today.
+
+## What I built
+
+[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds seven products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
+
+- **[VergMesh](https://cloudverg.com/products/vergmesh/).** One WireGuard network across clouds, offices and laptops. One command per server, keys made on each machine and never sent to the console, and tunnels that stay up if the console is down. Routes carry traffic only after a person approves them.
+- **[VergShield](https://cloudverg.com/products/vergshield/).** One readable policy turned into nftables rules on every node. Rules are tested as you type, tried in watch mode first, versioned, and easy to undo. Before enforcing, it lists the connections it would drop.
+- **[VergMind](https://cloudverg.com/products/vergmind/).** Monitoring for websites, ports, certificates, DNS, cron jobs by check-in, and private services from inside the network. It learns what is normal for each hour of the week and opens an incident only on a real change, listing what changed just before.
+- **[VergVitals](https://cloudverg.com/products/vergvitals/).** Disk, memory, load, failed services, containers and waiting updates, read by the agent already running for VergMesh. A trend over the last three days warns when a disk will fill, days ahead.
+- **[VergRail](https://cloudverg.com/products/vergrail/).** Measures the path between the server next to your data and the server next to your GPUs with real traffic, then plans the transfer: how many streams, how long it takes and what the egress costs. A traffic meter counts what each link carries.
+- **[VergForge](https://cloudverg.com/products/vergforge/).** Blueprints as OpenTofu you can read and keep in your own repository, for six clouds, plus a cloud-init file and script for any other Linux server. The gateway joins the mesh by itself on first boot, with its route ready to approve.
+- **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
+
+The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  P[Person in the console] --> W[Workspace<br/>nodes, policy, change log]
+  W --> M[VergMesh<br/>WireGuard network]
+  W --> S[VergShield<br/>policy to nftables]
+  F[VergForge<br/>OpenTofu blueprint] -- gateway joins on first boot --> M
+  M --> N[Node agent<br/>reports every 30 s]
+  S -- rules per node --> N
+  N --> V[VergVitals<br/>server health]
+  N --> R[VergRail<br/>lane measurements]
+  V --> I[VergMind<br/>incidents]
+  R --> I
+  W -- what changed just before --> I
+  W --> O[VergProof<br/>controls and evidence pack]
+  I --> O
+  W -- signed JSON --> A[Your audit system]
+```
+
+## Engineering highlights
+
+- **Keys stay on the machine.** Each node makes its own WireGuard keys and never sends them to the console, so the console cannot read the traffic.
+- **The data plane outlives the control plane.** If the console is down nothing changes: tunnels that are up stay up.
+- **Safe to enforce.** A policy is tested as you type, runs in watch mode first, and before enforcing it checks the last day of connections against the new text and lists any it would drop. Changes are versioned with a way back.
+- **Incidents carry their cause.** Each incident lists the policy change, route approval or node outage that came just before it, because the same console recorded both.
+- **Alerts wait for a real change.** A monitor is down after two failed checks in a row, and a public failure is confirmed from a second location before anyone is paged.
+- **Forecasts, not thresholds.** Disk warnings come from a trend fitted to the last three days, with one big copy or restore set aside so it cannot fake a trend.
+- **Measured transfer plans.** VergRail pings 20 times, finds the largest packet that passes whole, sends real traffic for ten seconds, then picks the fewest parallel streams that fill about 95 percent of the measured speed.
+- **Evidence from the system itself.** Controls come from people, keys, nodes, the published policy, the audit log and monitoring, not from forms filled in by hand.
+
+## Stack
+
+WireGuard · nftables · OpenTofu and cloud-init · iperf3 · Single sign-on and SCIM · OpenAPI · signed JSON webhooks · SHA-256 evidence manifests
+
+## Screens
+
+<p>
+  <img src="screenshots/phone.png" alt="Cloudverg Console on a phone" width="300">
+</p>
+
+---
+
+<sub>The product source is private. This repository documents the product and the engineering decisions behind it. © 2026 [CloudVerg](https://cloudverg.com/) LLC. All rights reserved.</sub>

@@ -12,7 +12,7 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 
 ## What I built
 
-[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds all sixteen Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
+[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds all seventeen Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
 
 - **[VergLaunch](https://console.cloudverg.com/docs/launch).** A free first-day checklist for a new company: DNS, email authentication, GitHub org rules, the private network and monitors, with guided steps for the parts that must stay with a person.
 - **[VergAI](https://console.cloudverg.com/docs/vergai).** Watches every Verg product, finds issues and applies safe fixes on its own. It starts in tell-me mode, and every action is audited.
@@ -30,10 +30,9 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 - **[VergCrew](https://cloudverg.com/products/vergcrew/).** One page to bring a person in or take them out across Google Workspace, Microsoft 365, GitHub, Slack and your own servers, with one record of what changed.
 - **[VergGate](https://cloudverg.com/products/verggate/).** Safe access for AI coding agents over MCP. Each agent gets scoped, logged and revocable access to the servers, logs and read-only database queries you allow, and it stays off until you allow it.
+- **[VergApps](https://console.cloudverg.com/docs/apps).** Open-source business apps (Vaultwarden, Umami, Listmonk, Metabase, Twenty CRM) installed on your own servers with one click, each with single sign-on, a monitor, a certificate and backups.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
-
-Being built now and coming next: one-click open-source business apps (VergApps).
 
 ## Watch it
 

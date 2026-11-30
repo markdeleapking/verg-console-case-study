@@ -12,7 +12,7 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 
 ## What I built
 
-[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds seven products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
+[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds the Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
 
 - **[VergMesh](https://cloudverg.com/products/vergmesh/).** One WireGuard network across clouds, offices and laptops. One command per server, keys made on each machine and never sent to the console, and tunnels that stay up if the console is down. Routes carry traffic only after a person approves them.
 - **[VergShield](https://cloudverg.com/products/vergshield/).** One readable policy turned into nftables rules on every node. Rules are tested as you type, tried in watch mode first, versioned, and easy to undo. Before enforcing, it lists the connections it would drop.
@@ -20,13 +20,14 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergVitals](https://cloudverg.com/products/vergvitals/).** Disk, memory, load, failed services, containers and waiting updates, read by the agent already running for VergMesh. A trend over the last three days warns when a disk will fill, days ahead.
 - **[VergRail](https://cloudverg.com/products/vergrail/).** Measures the path between the server next to your data and the server next to your GPUs with real traffic, then plans the transfer: how many streams, how long it takes and what the egress costs. A traffic meter counts what each link carries.
 - **[VergForge](https://cloudverg.com/products/vergforge/).** Blueprints as OpenTofu you can read and keep in your own repository, for six clouds, plus a cloud-init file and script for any other Linux server. The gateway joins the mesh by itself on first boot, with its route ready to approve.
+- **[VergVault](https://cloudverg.com/products/vergvault/).** Keeps git repositories on two or more of your own Linux machines on a VergMesh network: a primary and copies. Copies travel over the private network every five minutes by fast-forward only, never forced and never deleted, and a diverged branch is left alone and reported. Push keys can run git and nothing else. Every copy gets a weekly git fsck, and a stale, behind, diverged, damaged or mirror problem opens a VergMind incident. "Verify a restore" clones every repository into a temporary folder, runs git fsck, matches it with the copy and deletes the clone. Push-only mirrors to GitHub or GitLab are available. A VergProof control covers source code kept in two or more places and checked weekly.
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
 
 ## Watch it
 
-A ten minute walk through all seven products on a real multi-region network, with chapters for each one.
+A ten minute walk through seven of the products on a real multi-region network, with chapters for each one.
 
 <a href="https://youtu.be/O629VyUkZgk"><img src="screenshots/demo-film.jpg" alt="Cloudverg Console demo film on YouTube" width="640"></a>
 
@@ -45,6 +46,8 @@ flowchart LR
   V --> I[VergMind<br/>incidents]
   R --> I
   W -- what changed just before --> I
+  W --> T[VergVault<br/>git copies on your machines]
+  T -- stale or damaged --> I
   W --> O[VergProof<br/>controls and evidence pack]
   I --> O
   W -- signed JSON --> A[Your audit system]

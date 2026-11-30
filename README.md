@@ -1,6 +1,6 @@
 # Cloudverg Console
 
-**One console for a private network, its access rules, its monitoring, its server health, its data lanes, its infrastructure blueprints, its backups, its git copies and its audit evidence.**
+**One agent and one console for small teams that run their own servers: the network, the rules, monitoring and on-call, server health, server sizing, certificates, backups, git copies, deploys and audit evidence.**
 
 [Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 
@@ -14,17 +14,24 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 
 [Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds the Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
 
+- **[VergLaunch](https://console.cloudverg.com/docs/launch).** A free first-day checklist for a new company: DNS, email authentication, GitHub org rules, the private network and monitors, with guided steps for the parts that must stay with a person.
+- **[VergAI](https://console.cloudverg.com/docs/vergai).** Watches every Verg product, finds issues and applies safe fixes on its own. It starts in tell-me mode, and every action is audited.
 - **[VergMesh](https://cloudverg.com/products/vergmesh/).** One WireGuard network across clouds, offices and laptops. One command per server, keys made on each machine and never sent to the console, and tunnels that stay up if the console is down. Routes carry traffic only after a person approves them.
 - **[VergShield](https://cloudverg.com/products/vergshield/).** One readable policy turned into nftables rules on every node. Rules are tested as you type, tried in watch mode first, versioned, and easy to undo. Before enforcing, it lists the connections it would drop.
-- **[VergMind](https://cloudverg.com/products/vergmind/).** Monitoring for websites, ports, certificates, DNS, cron jobs by check-in, and private services from inside the network. It learns what is normal for each hour of the week and opens an incident only on a real change, listing what changed just before.
+- **[VergMind](https://cloudverg.com/products/vergmind/).** Monitoring for websites, ports, certificates, DNS, cron jobs by check-in, and private services from inside the network. It learns what is normal for each hour of the week and opens an incident only on a real change, listing what changed just before. It runs on-call and escalation and keeps status pages, and it imports monitors from UptimeRobot and Better Stack and on-call schedules from Opsgenie and PagerDuty.
 - **[VergVitals](https://cloudverg.com/products/vergvitals/).** Disk, memory, load, failed services, containers and waiting updates, read by the agent already running for VergMesh. A trend over the last three days warns when a disk will fill, days ahead.
 - **[VergRail](https://cloudverg.com/products/vergrail/).** Measures the path between the server next to your data and the server next to your GPUs with real traffic, then plans the transfer: how many streams, how long it takes and what the egress costs. A traffic meter counts what each link carries.
+- **[VergFit](https://cloudverg.com/products/vergfit/).** Shows whether each server is the right size, and what a smaller plan at Hetzner, Contabo, OVHcloud or DigitalOcean would save.
 - **[VergForge](https://cloudverg.com/products/vergforge/).** Blueprints as OpenTofu you can read and keep in your own repository, for six clouds, plus a cloud-init file and script for any other Linux server. The gateway joins the mesh by itself on first boot, with its route ready to approve.
+- **[VergCert](https://cloudverg.com/products/vergcert/).** Every certificate your names serve, with renewal warnings and a watch on the public certificate logs for your domains.
+- **[VergShip](https://cloudverg.com/products/vergship/).** Signed operations and sealed secrets on your servers. The console can run no command on its own.
 - **[VergKeep](https://cloudverg.com/products/vergkeep/).** Backups of PostgreSQL databases (one dump per database, native or Docker) and folders on Linux machines. Copies stay on your own machines in at least two places, reached over the private mesh with one login per source. Each backup is encrypted with a key made on the source that never leaves it, so the console never holds it. It keeps daily, weekly and monthly copies with a 7-day hold on the storage machines against deletion, opens a VergMind incident when a backup is late or fails, and restores copies into a throwaway server or folder with no network access, on a schedule or on demand, reporting the tables, rows or files that came back. A VergProof control reads the result from live state.
 - **[VergVault](https://cloudverg.com/products/vergvault/).** Keeps git repositories on two or more of your own Linux machines on a VergMesh network: a primary and copies. Copies travel over the private network every five minutes by fast-forward only, never forced and never deleted, and a diverged branch is left alone and reported. Push keys can run git and nothing else. Every copy gets a weekly git fsck, and a stale, behind, diverged, damaged or mirror problem opens a VergMind incident. "Verify a restore" clones every repository into a temporary folder, runs git fsck, matches it with the copy and deletes the clone. Push-only mirrors to GitHub or GitLab are available. A VergProof control covers source code kept in two or more places and checked weekly.
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
+
+Being built now and coming next: app deploys from git on your own servers with a health-gated switch and one-click rollback, Heroku import, one-click open-source business apps (VergApps), safe scoped access for AI coding agents (VergGate), and one-click onboarding and offboarding across Google Workspace, GitHub, Slack and your servers (VergCrew).
 
 ## Watch it
 
@@ -54,6 +61,13 @@ flowchart LR
   W --> O[VergProof<br/>controls and evidence pack]
   I --> O
   W -- signed JSON --> A[Your audit system]
+  N --> FI[VergFit<br/>right-size and savings]
+  W --> C[VergCert<br/>certificates and CT logs]
+  C -- expiring or unexpected --> I
+  W --> SH[VergShip<br/>signed operations]
+  SH -- per node --> N
+  AI[VergAI<br/>finds issues, safe fixes] -. watches .-> I
+  AI -. audited actions .-> W
 ```
 
 ## Engineering highlights

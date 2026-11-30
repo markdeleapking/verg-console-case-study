@@ -1,6 +1,6 @@
 # Cloudverg Console
 
-**One console for a private network, its access rules, its monitoring, its server health, its data lanes, its infrastructure blueprints and its audit evidence.**
+**One console for a private network, its access rules, its monitoring, its server health, its data lanes, its infrastructure blueprints, its backups, its git copies and its audit evidence.**
 
 [Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 

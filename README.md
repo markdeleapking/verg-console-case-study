@@ -12,9 +12,9 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 
 ## What I built
 
-[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds all seventeen Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
+[Cloudverg Console](https://cloudverg.com/products/console/) is the workspace that holds the Verg products. They share one set of nodes, one policy and one change log, which is what lets each one use the facts of the others.
 
-- **[VergLaunch](https://console.cloudverg.com/docs/launch).** A free first-day checklist for a new company: DNS, email authentication, GitHub org rules, the private network and monitors, with guided steps for the parts that must stay with a person.
+- **[VergLaunch](https://console.cloudverg.com/docs/launch).** A first-day checklist for a new company: DNS, email authentication, GitHub org rules, the private network and monitors, with guided steps for the parts that must stay with a person.
 - **[VergAI](https://console.cloudverg.com/docs/vergai).** Watches every Verg product, finds issues and applies safe fixes on its own. It starts in tell-me mode, and every action is audited.
 - **[VergMesh](https://cloudverg.com/products/vergmesh/).** One WireGuard network across clouds, offices and laptops. One command per server, keys made on each machine and never sent to the console, and tunnels that stay up if the console is down. Routes carry traffic only after a person approves them.
 - **[VergShield](https://cloudverg.com/products/vergshield/).** One readable policy turned into nftables rules on every node. Rules are tested as you type, tried in watch mode first, versioned, and easy to undo. Before enforcing, it lists the connections it would drop.
@@ -29,8 +29,11 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergVault](https://cloudverg.com/products/vergvault/).** Keeps git repositories on two or more of your own Linux machines on a VergMesh network: a primary and copies. Copies travel over the private network every five minutes by fast-forward only, never forced and never deleted, and a diverged branch is left alone and reported. Push keys can run git and nothing else. Every copy gets a weekly git fsck, and a stale, behind, diverged, damaged or mirror problem opens a VergMind incident. "Verify a restore" clones every repository into a temporary folder, runs git fsck, matches it with the copy and deletes the clone. Push-only mirrors to GitHub or GitLab are available. A VergProof control covers source code kept in two or more places and checked weekly.
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 - **[VergCrew](https://cloudverg.com/products/vergcrew/).** One page to bring a person in or take them out across Google Workspace, Microsoft 365, GitHub, Slack and your own servers, with one record of what changed.
-- **[VergGate](https://cloudverg.com/products/verggate/).** Safe access for AI coding agents over MCP. Each agent gets scoped, logged and revocable access to the servers, logs and read-only database queries you allow, and it stays off until you allow it.
-- **[VergApps](https://console.cloudverg.com/docs/apps).** Open-source business apps (Vaultwarden, Umami, Listmonk, Metabase, Twenty CRM) installed on your own servers with one click, each with single sign-on, a monitor, a certificate and backups.
+- **[VergGate](https://cloudverg.com/products/verggate/).** Safe access for AI coding agents over MCP: each agent gets scoped, logged and revocable access to the servers, logs and read-only database queries you allow, off until you allow it.
+- **[VergApps](https://cloudverg.com/products/vergapps/).** Open-source business apps installed on your own servers, each with single sign-on, a monitor, a certificate and backups.
+- **[VergMail](https://cloudverg.com/products/vergmail/).** Checks a domain's mail setup over DNS and says what to fix: MX, SPF and DMARC, each marked pass, warn or fail. A fuller audit adds DKIM, MTA-STS, TLS reporting and BIMI.
+- **[VergCache](https://cloudverg.com/products/vergcache/).** Purges Cloudflare's edge cache for a site after a deploy, the whole site or only the paths that changed, and reads, adds and removes its Cache Rules. Every command runs on your own computer with your own token.
+- **[VergPerf](https://cloudverg.com/products/vergperf/).** Measures what a visitor really gets from production, with no browser: time to first byte, whether the edge caches the page, a Vary header that defeats the cache, page weight over the wire and images without srcset.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
 

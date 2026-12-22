@@ -32,12 +32,24 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergProof](https://cloudverg.com/products/vergproof/).** Audit controls read from live state and mapped to SOC 2, ISO 27001, PCI DSS, HIPAA, the CIS Controls, NIST CSF 2.0 and CISA CPG 2.0. An auditor gets a read-only link or an evidence pack checked against a SHA-256 manifest.
 - **[VergCrew](https://cloudverg.com/products/vergcrew/).** One page to bring a person in or take them out across Google Workspace, Microsoft 365, GitHub, Slack and your own servers, with one record of what changed.
 - **[VergGate](https://cloudverg.com/products/verggate/).** Safe access for AI coding agents over MCP: each agent gets scoped, logged and revocable access to the servers, logs and read-only database queries you allow, off until you allow it.
+- **[VergSafe](https://cloudverg.com/products/vergsafe/).** Team passwords, API tokens, SSH keys and env files, sealed on your own device before they leave it, with browser fill, health checks and keys for servers and agents.
 - **[VergApps](https://cloudverg.com/products/vergapps/).** Open-source business apps installed on your own servers, each with single sign-on, a monitor, a certificate and backups.
+- **[VergWatchdog](https://cloudverg.com/products/vergwatchdog/).** Every server decides every 20 seconds how much test, build and deploy work it takes, so live sites stay fast and a stopped runner restarts itself.
 - **[VergMail](https://cloudverg.com/products/vergmail/).** Checks a domain's mail setup over DNS and says what to fix: MX, SPF and DMARC, each marked pass, warn or fail. A fuller audit adds DKIM, MTA-STS, TLS reporting and BIMI.
 - **[VergCache](https://cloudverg.com/products/vergcache/).** Purges Cloudflare's edge cache for a site after a deploy, the whole site or only the paths that changed, and reads, adds and removes its Cache Rules. Every command runs on your own computer with your own token.
 - **[VergPerf](https://cloudverg.com/products/vergperf/).** Measures what a visitor really gets from production, with no browser: time to first byte, whether the edge caches the page, a Vary header that defeats the cache, page weight over the wire and images without srcset.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
+
+Two more products are sold on their own. [Verg-GOD](https://cloudverg.com/products/verg-god/) runs on your own computer and does the admin work an AI agent asks for, under your rules: $12 a computer a month or $120 a year. [Verg Calendar](https://cloudverg.com/productivity/verg-calendar/) is a booking page that also books from pasted times: $12 a month or $120 a year. Both are free for 14 days.
+
+## Pricing and getting started
+
+- **Pay for what you use.** Each product is a monthly add-on, from $9 to $49 a month at Starter size. The All products bundle holds every product except VergAI: $99 a month at Starter, $349 at Team and $999 at Business. Pay yearly and get 2 months free. VergMail, VergCache and VergPerf come with every workspace.
+- **Try it first.** The trial is 14 days with no card. After it, VergMesh and VergVault stay free at a small size.
+- **Start.** [Create a workspace](https://console.cloudverg.com/signup), name your network, and run the join command it gives you on each server. The products you pay for are on in the console, and the rest can be added from the billing page.
+
+See [console pricing](https://cloudverg.com/pricing/console/) and the [docs](https://console.cloudverg.com/docs).
 
 ## Watch it
 

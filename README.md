@@ -34,11 +34,13 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergGate](https://cloudverg.com/products/verggate/).** Safe access for AI coding agents over MCP: each agent gets scoped, logged and revocable access to the servers, logs and read-only database queries you allow, off until you allow it.
 - **[VergSafe](https://cloudverg.com/products/vergsafe/).** Team passwords, API tokens, SSH keys and env files, sealed on your own device before they leave it, with browser fill, health checks and keys for servers and agents.
 - **[VergApps](https://cloudverg.com/products/vergapps/).** Open-source business apps installed on your own servers, each with single sign-on, a monitor, a certificate and backups.
+- **[VergSSO](https://cloudverg.com/products/vergsso/).** People open your business apps with the one account they already have. It speaks OpenID Connect, lets you choose who may open each app, can ask for two steps, and ends access in one place.
 - **[VergWatchdog](https://cloudverg.com/products/vergwatchdog/).** Every server decides every 20 seconds how much test, build and deploy work it takes, so live sites stay fast and a stopped runner restarts itself.
 - **[VergGovernor](https://cloudverg.com/products/verggovernor/).** Apps, agents and scripts ask before they spend. Your rules and budgets answer allow, ask or deny with the reason, and say which AI model a kind of work gets.
-- **[VergMail](https://cloudverg.com/products/vergmail/).** Checks a domain's mail setup over DNS and says what to fix: MX, SPF and DMARC, each marked pass, warn or fail. A fuller audit adds DKIM, MTA-STS, TLS reporting and BIMI.
-- **[VergCache](https://cloudverg.com/products/vergcache/).** Purges Cloudflare's edge cache for a site after a deploy, the whole site or only the paths that changed, and reads, adds and removes its Cache Rules. Every command runs on your own computer with your own token.
-- **[VergPerf](https://cloudverg.com/products/vergperf/).** Measures what a visitor really gets from production, with no browser: time to first byte, whether the edge caches the page, a Vary header that defeats the cache, page weight over the wire and images without srcset.
+- **[VergKeys](https://console.cloudverg.com/docs/keys).** The API keys your product gives its own customers: scopes, allowed sites, monthly limits, rotation and a check your product asks before it serves a call. Only a fingerprint of each key is kept.
+- **[VergMail](https://cloudverg.com/products/vergmail/).** Watches the mail records of up to 25 domains: MX, SPF, DMARC and DNSSEC every hour, and DKIM, MTA-STS, TLS-RPT, BIMI and DANE every day. It gives the exact record to publish and alerts when one gets weaker.
+- **[VergCache](https://cloudverg.com/products/vergcache/).** Purges Cloudflare's edge cache after a deploy, the whole site or by path, tag, folder or host, then fetches the pages to prove the old copy is gone. It says why any page is not cached, on Cloudflare or another CDN, and reads and writes Cache Rules. Every command runs on your own computer with your own token.
+- **[VergPerf](https://cloudverg.com/products/vergperf/).** Measures up to 10 pages, hourly by default: time to first byte, whether the edge caches the page, and its weight. It learns what is usual for each page and opens an incident when one slows down or falls out of the cache. One line of script adds Core Web Vitals from real visitors, with no cookies.
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
 
@@ -46,7 +48,7 @@ Two more products are sold on their own. [Verg-GOD](https://cloudverg.com/produc
 
 ## Pricing and getting started
 
-- **Pay for what you use.** Each product is a monthly add-on, from $9 to $49 a month at Starter size. The All products bundle holds every product except VergAI: $99 a month at Starter, $349 at Team and $999 at Business. Pay yearly and get 2 months free. VergMail, VergCache and VergPerf come with every workspace.
+- **Pay for what you use.** Each product is a monthly add-on, from $9 to $49 a month at Starter size. The All products bundle holds every product except VergAI: $99 a month at Starter, $349 at Team and $999 at Business. Pay yearly and get 2 months free. VergKeys, VergMail, VergCache and VergPerf come with every workspace.
 - **Try it first.** The trial is 14 days with no card. After it, VergMesh and VergVault stay free at a small size.
 - **Start.** [Create a workspace](https://console.cloudverg.com/signup), name your network, and run the join command it gives you on each server. The products you pay for are on in the console, and the rest can be added from the billing page.
 

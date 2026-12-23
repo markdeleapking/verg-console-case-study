@@ -37,7 +37,13 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergSSO](https://cloudverg.com/products/vergsso/).** People open your business apps with the one account they already have. It speaks OpenID Connect, lets you choose who may open each app, can ask for two steps, and ends access in one place.
 - **[VergWatchdog](https://cloudverg.com/products/vergwatchdog/).** Every server decides every 20 seconds how much test, build and deploy work it takes, so live sites stay fast and a stopped runner restarts itself.
 - **[VergGovernor](https://cloudverg.com/products/verggovernor/).** Apps, agents and scripts ask before they spend. Your rules and budgets answer allow, ask or deny with the reason, and say which AI model a kind of work gets.
-- **[VergKeys](https://console.cloudverg.com/docs/keys).** The API keys your product gives its own customers: scopes, allowed sites, monthly limits, rotation and a check your product asks before it serves a call. Only a fingerprint of each key is kept.
+- **[VergSign](https://cloudverg.com/productivity/vergsign/).** Sends contracts and gets them signed on any device, with no account for the signer. Everybody gets a sealed PDF with the full record, and there is no cap on documents.
+- **[VergForms](https://cloudverg.com/productivity/vergforms/).** Makes forms and surveys to share as a link, a QR code or on a website. Each answer can save a client, open a task or send a contract to sign.
+- **[VergWiki](https://cloudverg.com/productivity/vergwiki/).** Holds how a team does things, with versions and check dates, and publishes the parts customers need as a help center with your own brand.
+- **[VergTasks](https://cloudverg.com/productivity/vergtasks/).** Plans work as a list, a board, a calendar or a timeline, and shows a client a page they can follow without an account.
+- **[VergDeals](https://cloudverg.com/productivity/vergdeals/).** A sales pipeline that opens on the people who need you today, with a next step on every deal and a forecast. Imports from Pipedrive, HubSpot or CSV.
+- **[VergTime](https://cloudverg.com/productivity/vergtime/).** Tracks hours with a timer or a week grid, warns before a budget runs out, and turns approved hours into an invoice. It takes no screenshots.
+- **[VergInvoice](https://cloudverg.com/productivity/verginvoice/).** Sends proposals people accept online, turns them into invoices and reminds politely. The money goes straight to your bank.
 - **[VergKeys](https://cloudverg.com/products/vergkeys/).** The API keys your product gives its own customers: make, rotate and revoke them, set monthly limits and allowed sites, and see calls by day. Only a fingerprint of a key is kept.
 - **[VergMail](https://cloudverg.com/products/vergmail/).** Watches the mail records of up to 25 domains: MX, SPF, DMARC and DNSSEC every hour, and DKIM, MTA-STS, TLS-RPT, BIMI and DANE every day. It gives the exact record to publish and alerts when one gets weaker.
 - **[VergCache](https://cloudverg.com/products/vergcache/).** Purges Cloudflare's edge cache after a deploy, the whole site or by path, tag, folder or host, then fetches the pages to prove the old copy is gone. It says why any page is not cached, on Cloudflare or another CDN, and reads and writes Cache Rules. Every command runs on your own computer with your own token.
@@ -49,7 +55,7 @@ Two more products are sold on their own. [Verg-GOD](https://cloudverg.com/produc
 
 ## Pricing and getting started
 
-- **Pay for what you use.** Each product is a monthly add-on, from $9 to $49 a month at Starter size. The All products bundle holds every product except VergAI: $99 a month at Starter, $349 at Team and $999 at Business. Pay yearly and get 2 months free. VergKeys, VergKeys, VergMail, VergCache and VergPerf come with every workspace.
+- **Pay for what you use.** Each product is a monthly add-on, from $9 to $49 a month at Starter size. The All products bundle holds every product except VergAI: $99 a month at Starter, $349 at Team and $999 at Business. The seven Verg Work apps (VergSign, VergForms, VergWiki, VergTasks, VergDeals, VergTime and VergInvoice) are $9 a month each or $29 for all seven at Starter size. Pay yearly and get 2 months free. VergKeys, VergMail, VergCache and VergPerf come with every workspace.
 - **Try it first.** The trial is 14 days with no card. After it, VergMesh, VergVault and VergCert stay free at a small size.
 - **Start.** [Create a workspace](https://console.cloudverg.com/signup), name your network, and run the join command it gives you on each server. The products you pay for are on in the console, and the rest can be added from the billing page.
 

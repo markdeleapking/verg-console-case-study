@@ -2,7 +2,7 @@
 
 **One console for running servers, people, AI agents and client work. Take one product, a package for the job, or everything.**
 
-[Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
+[Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark DeLeap King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 
 ![CloudVerg Console: four packages, Verg Servers, Verg People, Verg Agents and Verg Work, from $39 a month each](screenshots/desktop.png)
 

@@ -4,7 +4,7 @@
 
 [Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark DeLeap King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 
-![CloudVerg Console: four packages, Verg Servers, Verg People, Verg Agents and Verg Work, from $39 a month each](screenshots/desktop.png)
+![CloudVerg Console: four packages, Verg Servers, Verg People, Verg Agents and Verg Work, from $34.99 a month](screenshots/desktop.png)
 
 ## The problem
 
@@ -21,7 +21,7 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 | [Verg Servers](https://cloudverg.com/products/verg-servers/) | A team that runs its own servers | VergMesh, VergMind, VergDomains, VergKeep, VergShip |
 | [Verg People](https://cloudverg.com/products/verg-people/) | A company that hires and faces an audit | VergCrew, VergSafe, VergProof |
 | [Verg Agents](https://cloudverg.com/products/verg-agents/) | A team that lets AI agents work | VergGate, VergSafe, VergAI |
-| [Verg Work](https://cloudverg.com/productivity/) | An agency or a service firm | Eleven apps for client work |
+| [Verg Work](https://cloudverg.com/productivity/) | An agency or a service firm | Twelve apps for client work, also sold as [VergSuite](https://vergsuite.com/) |
 
 ### The products
 
@@ -51,7 +51,7 @@ Teams with servers in several clouds, an office and a few laptops end up with a 
 - **[VergGate](https://cloudverg.com/products/verggate/).** Gives an AI coding agent its own identity and read-only access to your servers: logs, app status and SQL. The servers enforce it, and one button stops every agent.
   - [VergGovernor](https://cloudverg.com/products/verggovernor/), spending: allows, asks or denies by your rules and budgets, and keeps one ledger.
 - **[VergAI](https://cloudverg.com/products/vergai/).** Watches every Verg product, explains an incident in plain words, fixes what a tested playbook can fix safely, proves the fix worked and hands the rest to a person with the steps written out. Ask answers questions from your live data, with a link to every source.
-- **[Verg Work](https://cloudverg.com/productivity/).** Eleven apps on one client list, sold together: [VergForms](https://cloudverg.com/productivity/vergforms/), [VergDeals](https://cloudverg.com/productivity/vergdeals/), [VergSign](https://cloudverg.com/productivity/vergsign/), [VergTasks](https://cloudverg.com/productivity/vergtasks/), [VergTime](https://cloudverg.com/productivity/vergtime/), [VergInvoice](https://cloudverg.com/productivity/verginvoice/), [VergFiles](https://cloudverg.com/productivity/vergfiles/), [VergTables](https://cloudverg.com/productivity/vergtables/), [VergBoards](https://cloudverg.com/productivity/vergboards/), [VergChat](https://cloudverg.com/productivity/vergchat/) and [VergWiki](https://cloudverg.com/productivity/vergwiki/).
+- **[Verg Work](https://cloudverg.com/productivity/).** Twelve apps on one client list, sold together from $34.99 a month for the whole team, also on their own site as [VergSuite](https://vergsuite.com/): [VergForms](https://cloudverg.com/productivity/vergforms/), [VergDeals](https://cloudverg.com/productivity/vergdeals/), [VergSign](https://cloudverg.com/productivity/vergsign/), [VergTasks](https://cloudverg.com/productivity/vergtasks/), [VergTime](https://cloudverg.com/productivity/vergtime/), [VergInvoice](https://cloudverg.com/productivity/verginvoice/), [VergFiles](https://cloudverg.com/productivity/vergfiles/), [VergTables](https://cloudverg.com/productivity/vergtables/), [VergBoards](https://cloudverg.com/productivity/vergboards/), [VergChat](https://cloudverg.com/productivity/vergchat/), [VergWiki](https://cloudverg.com/productivity/vergwiki/) and [VergInbox](https://cloudverg.com/productivity/verginbox/), every mailbox in one window.
 
 Every workspace also has a setup checklist, API keys for your own customers, VergMail, VergCache and VergPerf at no charge.
 
@@ -66,7 +66,8 @@ Three prices, in US dollars a month for the whole workspace. A year costs ten mo
 | Per month | Starter | Team | Business |
 |---|---|---|---|
 | Any one product | $19 | $59 | $179 |
-| Any package | $39 | $129 | $379 |
+| Verg Servers, Verg People or Verg Agents | $39 | $129 | $379 |
+| Verg Work (VergSuite) | $34.99 | $98.99 | $198.99 |
 | Everything, VergAI included | $99 | $349 | $999 |
 
 - **Try it first.** 14 days of every product, with no card. After the trial a small private network (1 network, 10 nodes, 3 people), copies of 3 code repositories and certificate checks for 5 names stay free.

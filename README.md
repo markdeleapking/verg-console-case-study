@@ -57,7 +57,7 @@ Every workspace also has a setup checklist, API keys for your own customers, Ver
 
 The console itself adds single sign-on and SCIM provisioning, workspace time zones, an audit log delivered to your own system as signed JSON, and an API with an OpenAPI description.
 
-Beside the console, [Verg-GOD](https://cloudverg.com/products/verg-god/) does admin work on your own computer when Claude or a script asks, under your rules, from $12 a month. [VergCalendar](https://cloudverg.com/productivity/verg-calendar/) is a booking page that knows when you are free, from $12 a month. [VergStandby](https://cloudverg.com/products/vergstandby/) keeps a second server ready to take over, from $29 a month.
+Beside the console, [Verg-GOD](https://cloudverg.com/products/verg-god/) does admin work on your own computer when Claude or a script asks, under your rules, from $12 a month. [VergCalendar](https://cloudverg.com/productivity/verg-calendar/) is a booking page that knows when you are free, from $12 a month. [VergStandby](https://cloudverg.com/products/vergstandby/) keeps a second server ready to take over, from $29 a month. [VergMail Hosting](https://vergone.com/software/email/) runs hosted mailboxes on your own domain or a CloudVerg address, from $4.99 a month.
 
 ## Pricing and getting started
 

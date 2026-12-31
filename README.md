@@ -2,9 +2,9 @@
 
 **One console for running servers, people, AI agents and client work. Take one product, a package for the job, or everything.**
 
-[Live site](https://cloudverg.com/products/console/) · [Ten minute demo](https://youtu.be/O629VyUkZgk) · Built and run by [Mark DeLeap King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
+[Live site](https://cloudverg.com/products/console/) · [Nineteen minute demo](https://youtu.be/9mhQgLNtUVw) · Built and run by [Mark DeLeap King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/)
 
-![CloudVerg Console: four packages, Verg Servers, Verg People, Verg Agents and Verg Work, from $34.99 a month](screenshots/desktop.png)
+![CloudVerg Console: single sign-on, workspaces, the audit log and the API in one place](screenshots/desktop.png)
 
 ## The problem
 
@@ -77,9 +77,9 @@ See [console pricing](https://cloudverg.com/pricing/console/) and the [docs](htt
 
 ## Watch it
 
-A ten minute walk through the console on a real multi-region network, with a chapter for each part. It was filmed when the console had seven products, so some names in it are now parts of VergMesh and VergMind.
+A nineteen minute walk through the console on a real multi-region network, with a chapter for each part.
 
-<a href="https://youtu.be/O629VyUkZgk"><img src="screenshots/demo-film.jpg" alt="CloudVerg Console demo film on YouTube" width="640"></a>
+<a href="https://youtu.be/9mhQgLNtUVw"><img src="screenshots/demo-film.jpg" alt="CloudVerg Console demo film on YouTube" width="640"></a>
 
 ## Architecture
 

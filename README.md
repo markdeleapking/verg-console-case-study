@@ -137,7 +137,7 @@ WireGuard · nftables · OpenTofu and cloud-init · iperf3 · Single sign-on and
 ## Screens
 
 <p>
-  <img src="screenshots/phone.png" alt="Verg Servers on a phone" width="300">
+  <img src="screenshots/phone.png" alt="CloudVerg Console on a phone" width="300">
 </p>
 
 ---
